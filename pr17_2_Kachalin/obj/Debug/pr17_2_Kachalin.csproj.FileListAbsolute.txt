@@ -1,0 +1,15 @@
+C:\Users\305-7\Desktop\pr17_2_Kachalin\bin\Debug\pr17_2_Kachalin.exe.config
+C:\Users\305-7\Desktop\pr17_2_Kachalin\bin\Debug\pr17_2_Kachalin.exe
+C:\Users\305-7\Desktop\pr17_2_Kachalin\bin\Debug\pr17_2_Kachalin.pdb
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin.csproj.AssemblyReference.cache
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\MainWindow.g.cs
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\App.g.cs
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin_MarkupCompile.cache
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin_MarkupCompile.lref
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\MainWindow.baml
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin.g.resources
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin.Properties.Resources.resources
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin.csproj.GenerateResource.cache
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin.csproj.CoreCompileInputs.cache
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin.exe
+C:\Users\305-7\Desktop\pr17_2_Kachalin\obj\Debug\pr17_2_Kachalin.pdb

@@ -1,0 +1,34 @@
+﻿<Window x:Class="pr17_2_Kachalin.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr17_2_Kachalin"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Width="900">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="15*"/>
+            <ColumnDefinition Width="154*"/>
+            <ColumnDefinition Width="56*"/>
+        </Grid.ColumnDefinitions>
+        <TextBox x:Name="textbox1" HorizontalAlignment="Left" Height="25" Margin="15,50,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="300" TextChanged="textbox1_TextChanged" Grid.ColumnSpan="2"/>
+        <Label Content="Введите массив из целых чисел разделяя их пробелом " HorizontalAlignment="Left" Margin="10,19,0,0" VerticalAlignment="Top" Width="340" Grid.ColumnSpan="2"/>
+        <Label Content="Результаты:" HorizontalAlignment="Left" Margin="15,120,0,0" VerticalAlignment="Top" Height="25" Width="170" Grid.ColumnSpan="2"/>
+        <ListBox x:Name="listbox1" HorizontalAlignment="Left" Height="175" Margin="15,150,0,0" VerticalAlignment="Top" Width="260" Grid.ColumnSpan="2"/>
+        <Button Content="Решить" HorizontalAlignment="Left" Margin="35,89,0,0" VerticalAlignment="Top" Width="125" Height="26" Click="Button_Click" Grid.Column="1"/>
+        <TextBox x:Name="textbox2" HorizontalAlignment="Left" Height="23" Margin="435,121,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="270" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <TextBox x:Name="textbox3" HorizontalAlignment="Left" Height="23" Margin="435,151,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="270" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <Label Content="Название страны" HorizontalAlignment="Left" Margin="325,118,0,0" VerticalAlignment="Top" Grid.Column="1"/>
+        <Label Content="Численость населения" HorizontalAlignment="Left" Margin="296,147,0,0" VerticalAlignment="Top" Grid.Column="1"/>
+        <Button Content="Упорядочить" HorizontalAlignment="Left" Margin="380,275,0,0" VerticalAlignment="Top" Width="130" Height="30" Click="Button_Click_2" Grid.Column="1"/>
+        <Button Content="Добавить в список" HorizontalAlignment="Left" Margin="550,275,0,0" VerticalAlignment="Top" Width="124" Height="30" Click="Button_Click_1" RenderTransformOrigin="0.645,0.467" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <ListBox x:Name="listbox2" HorizontalAlignment="Left" Height="100" Margin="380,10,0,0" VerticalAlignment="Top" Width="325" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <ListBox x:Name="listbox3" HorizontalAlignment="Left" Height="75" Margin="370,320,0,0" VerticalAlignment="Top" Width="335" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <TextBox x:Name="textboxcount" HorizontalAlignment="Left" Height="23" Margin="435,179,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="270" Grid.ColumnSpan="2" TextChanged="TextBox_TextChanged" Grid.Column="1"/>
+        <Label Content="Минимальная численость" HorizontalAlignment="Left" Margin="277,176,0,0" VerticalAlignment="Top" Grid.Column="1"/>
+        <TextBox x:Name="listbox5" HorizontalAlignment="Left" Height="23" Margin="435,215,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="245" Grid.ColumnSpan="2" Grid.Column="1"/>
+        <Label Content="Поиск по букве" HorizontalAlignment="Left" Margin="325,212,0,0" VerticalAlignment="Top" Grid.Column="1"/>
+
+    </Grid>
+</Window>
